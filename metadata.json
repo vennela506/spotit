@@ -1,0 +1,6 @@
+{
+  "name": "SpotIt",
+  "description": "Spot it. Report it. Fix it. A civic-tech web app to collaboratively spot, report, verify, track, and resolve local community issues using AI-powered classification and mapping.",
+  "requestFramePermissions": ["geolocation", "notifications"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
